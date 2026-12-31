@@ -1,5 +1,6 @@
 {
   "bar": {
+    "background": "glassy",
     "centerAnchor": "omarchy.clock",
     "layout": {
       "center": [
@@ -51,6 +52,8 @@
           "id": "omarchy.system-update"
         }
       ],
+      "centerBegin": [],
+      "centerEnd": [],
       "left": [
         {
           "id": "omarchy.menu"
@@ -71,16 +74,22 @@
           "id": "omarchy.tray"
         },
         {
-          "id": "omarchy.agents"
+          "id": "glafeara.wireguard"
         },
         {
           "id": "omarchy.bluetooth"
         },
         {
-          "id": "omarchy.network"
+          "id": "omarchy.audio"
         },
         {
-          "id": "omarchy.audio"
+          "id": "remco.wireguard"
+        },
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "id": "omarchy.network"
         },
         {
           "id": "omarchy.monitor"
@@ -88,17 +97,17 @@
         {
           "id": "omarchy.power"
         }
-      ]
+      ],
+      "tray": []
     },
-    "position": "top",
-    "transparent": false
+    "position": "top"
   },
   "cloneSourceRestores": [
     "io.github.sirjul1337.lock-explorer"
   ],
   "disabledPlugins": [
-    "omarchy.background",
-    "omarchy.lock"
+    "omarchy.lock",
+    "omarchy.background"
   ],
   "idle": {
     "lock": 3000,
@@ -110,7 +119,7 @@
     },
     {
       "id": "io.github.sirjul1337.lock-explorer",
-      "avatar": "/home/push/Pictures/photos_shared/meMySelfAndI/IMG_20250926_160914.jpg",
+      "avatar": "/home/push/Pictures/fckafd.jpg",
       "blankMs": 900000,
       "bootResync": false,
       "design": "poster",
@@ -118,9 +127,9 @@
         "poster",
         "motion"
       ],
+      "openAs": "full",
       "unlock": "fade",
-      "unlockMs": 800,
-      "openAs": "full"
+      "unlockMs": 800
     }
   ],
   "version": 1

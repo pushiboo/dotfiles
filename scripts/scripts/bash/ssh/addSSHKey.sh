@@ -1,6 +1,6 @@
 #!/bin/bash
 # addKeys.sh — load SSH keys into a systemd-managed ssh-agent
-SSHKEY=archair_ed25519
+SSHKEY="${HOSTNAME}_ed25519"
 # --- Socket path ---
 if [[ -z "$XDG_RUNTIME_DIR" ]]; then
   echo "WARNING: XDG_RUNTIME_DIR is not set." >&2

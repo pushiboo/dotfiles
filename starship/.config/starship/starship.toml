@@ -18,6 +18,7 @@
 #
 format = """
 [](#f72585)\
+$hostname\
 $os\
 $username\
 [](fg:#f72585 bg:#7209b7 )\
@@ -54,6 +55,12 @@ style_user = "fg:black bg:#f72585"
 style_root = "bg:red"
 format = '[$user ]($style)'
 disabled = false
+
+[hostname]
+ssh_symbol = "󰢹 " # the nerd icons are not installed - we have to fix that later
+style = "fg:black bg:#f72585"
+format = "[$ssh_symbol$hostname ]($style)"
+# ssh_only = false
 
 [directory]
 style = "bg:#7209b7"
